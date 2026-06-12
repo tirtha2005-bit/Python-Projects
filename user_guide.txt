@@ -1,0 +1,34 @@
+*********
+Do not use this to spam comment , or you will be blocked by algorithm.
+*********
+
+
+At first open a chatspace(Massenger, Whatsapp)
+keep the cursor on the chatspace ,
+
+
+Now open a folder(let say bot), then open another folder named "venv"
+inside that (bot) folder.
+then, copy and paste the file(Chatbot.py) inside the (bot) folder not in the (venv) folder.
+
+
+open terminal                                          ::   ctrl + `
+in the terminal ,run(hit enter to run)                 ::   venv\Scripts\activate
+then run                                               ::   pip install pyautogui
+then type (in the codewritting space)                  ::   ctrl+s
+then, in the terminal ,run                             ::   python Chatbot.py
+
+
+the countdown started .........(immediately,follow the step marked starred below)
+********** 
+Careful : 
+then , keep the mouse cursor to the chatspace and click once , 
+so that the chatspace cursor starts to blink.
+**********
+
+
+**********
+To Skip the task : 
+Go to the terminal , type                              ::  ctrl + c 
+then                                                   ::  kill terminal
+**********
